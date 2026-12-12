@@ -1,30 +1,26 @@
 # Joana Nascimento
 
-**Geógrafa | Geoprocessamento e desenvolvimento geoespacial**
+**Geógrafa e doutoranda em Geografia na UFPE | Análise espacial e desenvolvimento geoespacial**
 
-Comecei minha trajetória como técnica de geoprocessamento. Hoje, como geógrafa, quero ampliar minha atuação no desenvolvimento de software para resolver problemas que têm uma dimensão territorial.
+Recife, Pernambuco, Brasil · [LinkedIn](https://www.linkedin.com/in/joana-geo/)
 
-Este é meu portfólio pessoal. Aqui vou reunir estudos independentes com dados abertos ou simulados, desde pequenos exercícios em Python até aplicações com mapas interativos.
+Curso o doutorado em Geografia na Universidade Federal de Pernambuco (UFPE), onde também me formei em Geografia. Sou mestre em Ciências Geodésicas e Tecnologias da Geoinformação. Há mais de cinco anos trabalho com geoprocessamento, sistemas de informação geográfica (SIG) e sensoriamento remoto.
 
-## O que quero explorar
+Minha experiência inclui organizar bases de dados geográficos, mapear o uso e a ocupação do solo e produzir mapas temáticos para apoiar o planejamento territorial e a gestão ambiental. Trabalho com **QGIS, ArcGIS e WebGIS** e tenho especializações em Geoprocessamento e Gestão Ambiental.
 
-- **Python e GeoPandas** para automatizar análises espaciais e testar os resultados.
-- **SQL e PostGIS** para investigar relações entre lugares, distâncias e áreas de influência.
-- **WebGIS** para criar mapas que outras pessoas possam consultar e explorar.
+## Da análise espacial ao desenvolvimento
 
-## Primeira pergunta de estudo
-
-Quais bairros têm mais praças por habitante? Quero comparar dois mapas de uma mesma cidade, um com o número de praças e outro com a quantidade por 10 mil moradores. O objetivo é entender como a escolha do indicador muda a leitura do território.
+O que me trouxe à programação foi a vontade de criar ferramentas para investigar o território. Nos meus projetos pessoais, estou aprofundando o uso de **Python e GeoPandas** para automatizar análises, de **SQL e PostGIS** para consultar dados espaciais e de mapas interativos para compartilhar resultados.
 
 ---
 
 <details>
 <summary><strong>English · About me</strong></summary>
 
-I’m a geographer who started out as a GIS technician. I’m now building my software development skills to tackle spatial questions.
+I’m a geographer and researcher based in Recife, Brazil. I’m pursuing a PhD in Geography at the Federal University of Pernambuco (UFPE). I hold a geography degree from UFPE and a master’s degree in Geodetic Sciences and Geoinformation Technologies, with postgraduate specializations in geoprocessing and environmental management.
 
-This personal portfolio will feature independent projects using open or simulated data. My interests include spatial analysis with Python and GeoPandas, spatial databases with SQL and PostGIS, and interactive web maps.
+I have over five years of experience in GIS, spatial analysis and remote sensing. I work with QGIS, ArcGIS and WebGIS to organize geographic data and map land use for territorial planning and environmental management.
 
-For my first study, I plan to compare two neighborhood maps showing the total number of public squares and the number per 10,000 residents. How does the choice of metric change what we see?
+My independent projects focus on geospatial development with Python, GeoPandas, SQL and PostGIS.
 
 </details>
