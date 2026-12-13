@@ -2,7 +2,7 @@
 
 **Geógrafa | Ciência de Dados Geoespaciais | Desenvolvimento Geoespacial**
 
-📍 Recife, Pernambuco, Brasil · [Portfólio JGCN Spatial](https://joanageo.github.io/) · [LinkedIn](https://www.linkedin.com/in/joana-geo/)
+📍 Recife, Pernambuco, Brasil · [JGCN Portfólio](https://joanageo.github.io/) · [LinkedIn](https://www.linkedin.com/in/joana-geo/)
 
 Sou mestre em Ciências Geodésicas e Tecnologias da Geoinformação e doutoranda em Geografia pela Universidade Federal de Pernambuco (UFPE). Tenho mais de cinco anos de experiência em geotecnologias, análise espacial e sensoriamento remoto.
 
